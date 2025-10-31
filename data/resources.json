@@ -1,0 +1,4 @@
+[
+    {"resource": "Лабораторное оборудование", "available": true},
+    {"resource": "Учебник по физике", "available": false}
+]
